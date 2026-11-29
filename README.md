@@ -6,10 +6,9 @@ https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.co
 The first launch takes about a minute. Each visitor gets their own private copy that resets when the tab is closed.
 
 ## What to try
-1. Open any product and press **Buy Now**. Place the order with any made-up name and address.
-2. You'll see a UPI QR with the exact amount. Enter any 12-digit number (e.g. `412345678901`) as the transaction ID.
-3. Open `/wp-admin` → **Store Panel**. Click **Payment received ✓**, then add a courier and tracking number and click **Mark shipped**.
-4. Go back to the order page and you'll see the tracker on **Shipped**.
+1. Open any product and press **Buy Now**. Enter a name and a 10-digit mobile number.
+2. You'll see a UPI QR with the exact amount and a **Confirm my payment on WhatsApp** button. It opens WhatsApp with a ready-made message (order number, items, amount); the customer attaches their payment screenshot and sends it.
+3. Open `/wp-admin` → **Store Panel**. The order shows **Confirmed on WhatsApp**. Click **Payment received ✓**, then add a courier and tracking number and click **Mark shipped**.
 
 Demo UPI ID `demostore@okaxis` is not a real account, so don't pay to it.
 
