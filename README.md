@@ -21,7 +21,7 @@ The first launch takes about a minute. It's a private copy that resets when you 
 3. They tap **Confirm my payment on WhatsApp**. WhatsApp opens to your number with a ready-made message (order number, item, amount, name, phone). They attach their payment screenshot and send it.
 4. You check the screenshot, ask for their delivery address in the same chat, and approve the payment in **Store Panel**.
 
-Customers can also use the normal cart and checkout (full address form). Unpaid orders cancel automatically after 48 hours and the stock goes back on sale.
+Customers can also add several items to the cart. The **Checkout page asks only for name + mobile number** too, then shows the same QR and WhatsApp button. Address, PIN code and email are not asked; you collect the address on WhatsApp. (To bring back the full address form: Store Panel → Store settings → Payments → untick "Cart checkout: ask only name + mobile number".) Unpaid orders cancel automatically after 48 hours and the stock goes back on sale.
 
 ---
 
