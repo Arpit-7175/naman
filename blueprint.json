@@ -1,0 +1,60 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "meta": {
+    "title": "PlayHub store demo",
+    "description": "WooCommerce gaming store with UPI QR payments and Store Panel",
+    "author": "Arpit-7175"
+  },
+  "landingPage": "/",
+  "preferredVersions": {
+    "php": "8.3",
+    "wp": "latest"
+  },
+  "features": {
+    "networking": true
+  },
+  "login": true,
+  "steps": [
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "wordpress.org/plugins",
+        "slug": "woocommerce"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "installTheme",
+      "themeData": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/Arpit-7175/naman/main/playhub.zip"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/Arpit-7175/naman/main/playhub-store.zip"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "setSiteOptions",
+      "options": {
+        "blogname": "RespawnHub",
+        "permalink_structure": "/%postname%/"
+      }
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php require_once '/wordpress/wp-load.php'; if ( class_exists('WC_Install') and wc_get_page_id('shop') < 1 ) { WC_Install::create_pages(); } playhub_run_import(true,true); require_once WP_PLUGIN_DIR . '/playhub-store/includes/panel.php'; phs_update_settings(array('enabled'=>'yes','upi_id'=>'demostore@okaxis','payee_name'=>'RespawnHub Demo')); phs_apply_shipping(49, 999); phs_maybe_create_pages(); set_theme_mod('whatsapp_number','919999999999'); set_theme_mod('reviews_count','1000'); update_option('woocommerce_coming_soon','no'); update_option('woocommerce_store_pages_only','no'); flush_rewrite_rules();"
+    }
+  ]
+}

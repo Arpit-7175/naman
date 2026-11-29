@@ -1,0 +1,33 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PlayHub live demo</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: store launcher. IDEA: the theme's own header bar. PICTURE: the launch button and the order flow. COLOUR: black + #56be60. TYPE: Inter. LAYOUT: one column. */
+:root{color-scheme:dark}*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;background:#000 radial-gradient(900px 500px at 0 40%,rgba(86,190,96,.14),transparent 60%);color:#f4f4f6;font:16px/1.55 Inter,system-ui,sans-serif;display:flex;flex-direction:column;overflow-x:clip}
+header{background:#121317;border-bottom:2px solid #56be60;padding:16px max(5vw,16px)}
+header b{font-weight:900;font-style:italic;text-transform:uppercase;font-size:22px;background:linear-gradient(90deg,#fff 45%,#56be60);-webkit-background-clip:text;background-clip:text;color:transparent}
+main{flex:1;display:grid;place-items:center;padding:40px max(5vw,16px)}
+.box{max-width:660px}h1{font-size:clamp(30px,5vw,46px);line-height:1.05;margin:0 0 14px;font-weight:900;text-wrap:balance}
+p{color:#b9bbc3;margin:0 0 26px}
+a.go{display:inline-flex;align-items:center;gap:10px;background:#56be60;color:#000;font-weight:700;padding:16px 28px;border-radius:14px;text-decoration:none;font-size:18px;min-height:44px}
+a.go:hover,a.go:focus-visible{background:#6ad374;outline:2px solid #fff;outline-offset:3px}
+ol{margin:30px 0 0;padding:0;list-style:none;counter-reset:s;display:grid;gap:10px}
+ol li{counter-increment:s;background:#121317;border:1px solid #26282f;border-radius:12px;padding:12px 14px 12px 52px;position:relative;color:#c8c9cf;font-size:15px}
+ol li::before{content:counter(s);position:absolute;left:14px;top:12px;width:26px;height:26px;border-radius:50%;background:#56be60;color:#000;font-weight:800;display:grid;place-items:center;font-size:13px}
+code{background:#24262d;padding:1px 6px;border-radius:5px;color:#fff}
+small{display:block;color:#7d808a;margin-top:18px;font-size:13px}
+</style></head><body>
+<header><b>PlayHub</b></header>
+<main><div class="box">
+<h1>Try the whole store: order, pay by UPI, verify, ship</h1>
+<p>This starts a real WordPress shop in a browser tab with WooCommerce, the PlayHub theme, the Store Kit plugin and 27 demo products. The first launch takes about a minute.</p>
+<a class="go" href="https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/Arpit-7175/naman/main/blueprint.json" rel="noopener">Launch live demo →</a>
+<ol>
+<li>Open any product and press <b>Buy Now</b>. Fill in any made-up name and address and place the order.</li>
+<li>You'll see a UPI QR with the exact amount. Type any 12-digit number, such as <code>412345678901</code>, as the transaction ID and submit.</li>
+<li>Go to <code>/wp-admin</code> → <b>Store Panel</b> and click <b>Payment received ✓</b>. Then enter a courier and tracking number and click <b>Mark shipped</b>.</li>
+<li>Go back to the order page and you'll see the tracker move to <b>Shipped</b>. Try <b>Store settings</b> too.</li>
+</ol>
+<small>You're logged in as admin. The demo can't send emails and is wiped when you close the tab. Demo UPI ID: demostore@okaxis, not a real account, so don't pay to it.</small>
+</div></main></body></html>
