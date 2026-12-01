@@ -2,6 +2,8 @@
 
 A complete online store for new and pre-owned games, consoles, accessories and PC parts, built on WordPress + WooCommerce.
 
+> 📖 **Already set up? Read the [Store Owner's Manual](MANUAL.md)** — daily order handling, adding products, changing the homepage, settings and troubleshooting.
+
 **Try the demo first (no login, runs in your browser):**
 https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/Arpit-7175/naman/main/blueprint.json
 The first launch takes about a minute. It's a private copy that resets when you close the tab.
