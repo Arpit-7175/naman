@@ -62,12 +62,12 @@ Approve a payment only after the money shows in your bank or UPI app; that one c
 
 ```mermaid
 flowchart LR
-    A["Awaiting payment<br/><small>customer pays by UPI QR</small>"] --> B["Payments to verify<br/><small>WhatsApp proof received</small>"]
+    A["Awaiting payment<br/>customer pays by UPI QR"] --> B["Payments to verify<br/>WhatsApp proof received"]
     B --> C{"Money in<br/>your bank?"}
-    C -- "yes: Payment received ✓" --> D["Ready to ship<br/><small>get address, then pack</small>"]
+    C -- "yes: Payment received ✓" --> D["Ready to ship<br/>get address, then pack"]
     C -- "no: Not received, customer resends" --> A
-    A -- "no payment in 48 hours" --> X["Cancelled<br/><small>stock back on sale</small>"]
-    D -- "Mark shipped" --> E["On the way<br/><small>courier + tracking added</small>"]
+    A -- "no payment in 48 hours" --> X["Cancelled<br/>stock back on sale"]
+    D -- "Mark shipped" --> E["On the way<br/>courier + tracking added"]
     E -- "Mark delivered" --> F["Delivered"]
 ```
 
