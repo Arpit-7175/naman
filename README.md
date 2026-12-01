@@ -58,7 +58,7 @@ Log in at `https://yourdomain.com/wp-admin`, then:
 - **Payments:** your **UPI ID** (e.g. `yourshop@okaxis`) and the name shown in UPI apps. Or upload your own **QR image** and tick "Show my QR image". You can also edit the WhatsApp message here, and turn Cash on Delivery on or off.
 - **Delivery:** charge per order (e.g. ₹49) and free delivery above (e.g. ₹999).
 - **Store status:** tick **Store is live**.
-- **Homepage banners:** upload 1920×520 images or edit the text banners.
+- **Homepage:** banners, category photos, Google reviews, reels, FAQ — see "Making changes yourself" below.
 - Press **Save settings**. The checklist at the top of **Store Panel** shows anything still missing.
 
 Use a **business UPI ID** (PhonePe Business, Paytm for Business, Google Pay for Business, BharatPe). Personal UPI IDs can hit limits and show "unverified" warnings to customers.
@@ -91,8 +91,33 @@ Use a **business UPI ID** (PhonePe Business, Paytm for Business, Google Pay for 
 ### Staff
 **Users → Add New**, role **Shop Manager**. Staff log straight into Store Panel and can handle orders and products, but can't change plugins, themes or users.
 
-### Change the look
-**Appearance → Customize → PlayHub Store:** colours (white or black background, accent colour), section titles, category tiles, FAQ, "We Assure" boxes, footer text and social links.
+### Making changes yourself (no coding)
+Almost everything is in **Store Panel → Store settings** (left menu in WordPress admin). Change what you want, then press **Save settings** at the bottom.
+
+| What you want to change | Where |
+|---|---|
+| Store name, logo, phone, email, WhatsApp number, footer text | Store settings → **Store info** |
+| UPI ID, payee name, QR image, WhatsApp message text, Cash on Delivery | Store settings → **Payments** |
+| Delivery charge / free delivery above | Store settings → **Delivery** |
+| Logo centre or left, homepage banners | Store settings → **Homepage** |
+| Which category shows first / second on the homepage, show or hide product rows | Store settings → **Homepage → Product rows** |
+| Category tiles: photo, name, which category they open (up to 8) | Store settings → **Categories** |
+| Google reviews: rating, count, reviews, link | Store settings → **Google reviews** |
+| Reels: paste Instagram reel links or upload videos | Store settings → **Reels** |
+| "We assure" boxes (24 hour delivery, best price…) | Store settings → **We assure** |
+| Badges under Add to cart on product pages (Free shipping, Easy return…) | Store settings → **Product page** |
+| FAQ questions and answers (up to 8) | Store settings → **FAQ** |
+| Colours, white/black background, section titles | Appearance → **Customize → PlayHub Store** |
+| Products, prices, photos, stock | **Products** |
+| Side menu links | Appearance → **Menus** (create a menu and assign it to "Side drawer menu") |
+
+**Google reviews:** either copy your real reviews from your Google Business profile into the list (one per line: `Name | 5 | review text | date`), or install the free plugin **Widgets for Google Reviews** (Plugins → Add New), connect your business, and paste its shortcode into the shortcode box. The shortcode then shows your live Google reviews automatically.
+
+**Reels:** paste Instagram reel links (e.g. `https://www.instagram.com/reel/ABC123/`), one per line. Or click **Upload / choose a video** to add your own short videos; they play automatically on the page. Keep videos small (under ~10 MB) on free hosting.
+
+**Category photos:** use square or 4:3 photos, around 800 px wide.
+
+The reviews and reels sections stay hidden from customers until you add something. While empty, only you (logged in) see a note showing where to add them.
 
 ---
 
